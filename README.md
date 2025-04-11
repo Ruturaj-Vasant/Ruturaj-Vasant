@@ -11,8 +11,6 @@
 ## 📄 Documents
 - **Technical Resume**: [View/Download](https://ruturaj-vasant.github.io/Profile/docs/Tech_Ruturaj_Vasant_Tambe_Resume.pdf)
 - **CV**: [View/Download](https://ruturaj-vasant.github.io/Profile/docs/Tech_Ruturaj_Vasant_Tambe_Resume.pdf)
-- **Academic Transcript**: [View/Download](https://ruturaj-vasant.github.io/Profile/docs/Transcript.pdf)
-
 ---
 
 ## 🌐 Connect With Me
