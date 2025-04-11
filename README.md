@@ -8,13 +8,25 @@
 
 </div>
 
+---
+
 ## 📑 Documents
 
-[![Resume](https://img.shields.io/badge/📄_Resume-View/Download-important?style=for-the-badge)](https://ruturaj-vasant.github.io/Profile/docs/Ruturaj_Vasant_Tambe_Resume_Tech.pdf)
-[![CV](https://img.shields.io/badge/📝_CV-View/Download-informational?style=for-the-badge)](https://ruturaj-vasant.github.io/Profile/docs/Ruturaj_Tambe_CV.pdf)
+- ![Resume](https://img.shields.io/badge/📄_Resume-View/Download-important)  
+  [Tech Resume](https://ruturaj-vasant.github.io/Profile/docs/Ruturaj_Vasant_Tambe_Resume_Tech.pdf)
 
-## 🤝 Connect
+- ![CV](https://img.shields.io/badge/📝_CV-View/Download-informational)  
+  [Full CV](https://ruturaj-vasant.github.io/Profile/docs/Ruturaj_Tambe_CV.pdf)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ruturaj-tambe-929364169)
-[![Email](https://img.shields.io/badge/Email-rvt2018@stern.nyu.edu-D14836?style=for-the-badge&logo=gmail)](mailto:rvt2018@stern.nyu.edu)
-[![Phone](https://img.shields.io/badge/Phone-+1(917)815--9432-25D366?style=for-the-badge&logo=whatsapp)](tel:+19178159432)
+---
+
+## 🌐 Connect
+
+- ![LinkedIn](https://img.shields.io/badge/LinkedIn-ruturaj--tambe--929364169-0A66C2?logo=linkedin&logoColor=white)
+  [linkedin.com/in/ruturaj-tambe-929364169](https://linkedin.com/in/ruturaj-tambe-929364169)
+
+- ![Email](https://img.shields.io/badge/Email-rvt2018@stern.nyu.edu-D14836?logo=gmail&logoColor=white)
+  [rvt2018@stern.nyu.edu](mailto:rvt2018@stern.nyu.edu)
+
+- ![Phone](https://img.shields.io/badge/Phone-+1(917)815--9432-25D366?logo=whatsapp&logoColor=white)
+  +1 (917) 815-9432
