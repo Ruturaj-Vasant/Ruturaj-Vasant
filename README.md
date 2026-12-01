@@ -1,65 +1,25 @@
-<h1 align="center">Hi 👋, I'm Ruturaj Vasant Tambe</h1>
-<h3 align="center">Tech Enthusiast | Performance Engineer | Entrepreneur | Artist</h3>
+## Ruturaj Vasant Tambe
 
-<p align="center">
-  <a href="https://ruturaj-vasant.github.io/Profile/">
-    <img src="https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen" />
-  </a>
-  <img src="https://img.shields.io/badge/PDFs-No%20Login%20Required-blue" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Ruturaj-Vasant.Ruturaj-Vasant" />
-</p>
+Performance engineer moving into AI inference. Six years of making systems faster and cheaper under load (load testing, capacity planning, cost), now applied to GPUs and LLM serving.
 
----
+- **Now:** MS in Information Systems at NYU (Courant and Stern), graduating December 2026. Research assistant at NYU, fine-tuning and serving open-weight LLMs with vLLM on A100 and RTX GPUs.
+- **Before:** Avaya, performance and capacity engineering for 22 microservices (throughput up 375%, $64K saved in observability costs). Zensoft, performance team lead for 20+ enterprise client projects, team grown from 5 to 23 engineers.
+- **Looking for:** full-time roles in AI inference, performance engineering, and forward deployed / solutions engineering.
 
-### 💼 About Me
+### Selected work
 
-- 🔭 I'm currently pursuing my Master’s at **NYU** and running an import-export startup — *Ruwian Exim*.
-- 🌱 Currently learning **Marketing, Business Strategy, and Global Trade Regulations**.
-- 🧠 Background in **Performance Engineering, Golang, Python, Kubernetes, and Cloud Tools**.
-- ✨ I'm also a **TEDx performer** and experimental artist (light/sand/ebru/graffiti).
-- 📜 I believe in *impact first, money second* — helped families move above the poverty line.
-- ⚡ Fun Fact: I value every rupee/dollar because I’ve earned it myself — makes life sweeter.
+| Project | What it shows |
+|---|---|
+| [cuda-multi-gpu-scaling](https://github.com/Ruturaj-Vasant/cuda-multi-gpu-scaling) | CUDA on 1–7 GPUs across machines without NVLink, Nsight profiling, and an analytical model that predicts when more GPUs pay off (13% error across machines, blind tests within 4–13%) |
+| [Distributed_Hetrogeneous_Training](https://github.com/Ruturaj-Vasant/Distributed_Hetrogeneous_Training) | ResNet-101 trained across Mac (MPS) and NVIDIA machines: gRPC parameter server, hardware-scored sharding, Top-K gradient compression |
+| [imagenet-performance-benchmark](https://github.com/Ruturaj-Vasant/imagenet-performance-benchmark) | Training throughput across Apple M-series, cloud CPU and NVIDIA GPUs, with roofline analysis |
+| [AI-Service-in-Container](https://github.com/Ruturaj-Vasant/AI-Service-in-Container) | Train-then-serve on Kubernetes (GKE): training Job, persistent model volume, FastAPI inference Deployment |
+| [Lekin_Web](https://github.com/Ruturaj-Vasant/Lekin_Web) | Browser workbench for scheduling research, running custom Python algorithms; live at [schedulekin.com](https://schedulekin.com/) |
 
----
+### Tools
 
-### 📑 My Key Documents
+CUDA · PyTorch · vLLM · Python · Go · Kubernetes · Docker · Terraform · GCP · Azure · Locust · JMeter · Datadog · Nsight Systems
 
-- 📄 [Technical Resume](https://ruturaj-vasant.github.io/Profile/docs/Ruturaj_Vasant_Tambe_Resume_Tech.pdf)  
-- 📝 [CV](https://ruturaj-vasant.github.io/Profile/docs/Ruturaj_Tambe_CV.pdf)  
-- 📚 Academic Transcript — Coming Soon!
+### Contact
 
----
-
-### 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/ruturaj-tambe-929364169" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-ruturaj--tambe-0A66C2?style=flat&logo=linkedin" />
-  </a>
-  <a href="mailto:rvt2018@stern.nyu.edu">
-    <img src="https://img.shields.io/badge/Email-rvt2018@stern.nyu.edu-D14836?style=flat&logo=gmail&logoColor=white" />
-  </a>
-  <a href="tel:+19178159432">
-    <img src="https://img.shields.io/badge/Phone-%2B1%20(917)%20815--9432-25D366?style=flat&logo=whatsapp" />
-  </a>
-</p>
-
----
-
-### 🛠️ Tools & Tech Stack
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" width="40" />
-</p>
-
----
-
-<!-- Optional: Add GIF banner or image here -->
-<!-- <img src="your-photo-url-or-gif.gif" width="100%" /> -->
+[LinkedIn](https://www.linkedin.com/in/ruturaj-tambe-929364169/) · [rvt2018@nyu.edu](mailto:rvt2018@nyu.edu) · [Portfolio](https://ruturaj-vasant.github.io/)
