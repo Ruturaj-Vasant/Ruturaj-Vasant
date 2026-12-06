@@ -22,4 +22,4 @@ CUDA · PyTorch · vLLM · Python · Go · Kubernetes · Docker · Terraform · 
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/ruturaj-tambe-929364169/) · [rvt2018@nyu.edu](mailto:rvt2018@nyu.edu) · [Portfolio](https://ruturaj-vasant.github.io/)
+[LinkedIn](https://www.linkedin.com/in/ruturaj-tambe/) · [rvt2018@nyu.edu](mailto:rvt2018@nyu.edu) · [Portfolio](https://ruturaj-vasant.github.io/)
